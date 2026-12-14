@@ -75,12 +75,19 @@ export const siteConfig = {
 
   projects: <Project[]>[
     {
-      title: "JZPIS",
+      title: "Little Projects",
+      description: "Here you may find little websites I have made.",
+      technologies: ["HTML", "CSS", "JS"],
+      href: "/little-websites",
+      repo: "https://github.com/KryptonScript"
+    },
+    {
+      title: "SPIS",
       description:
-        "Developed for final year project defense, Jimma Zone Prisoner Information System (JZPIS) securely stores prisoner information through a database system.",
+        "Some Prisoner Information System (SPIS) securely stores prisoner information through a MySQL database system.",
       technologies: ["HTML", "CSS", "JS", "PHP", "MySQL"],
-      href: "https://jzpis.netlify.app/",
-      repo: "https://github.com/KryptonScript/jzpis",
+      href: "https://somepis.netlify.app/",
+      repo: "https://github.com/KryptonScript/spis",
     },
     {
       title: "CV Kirubel",
@@ -105,6 +112,14 @@ export const siteConfig = {
       technologies: ["HTML", "CSS", "JS"],
       href: "https://classic-stopwatch.netlify.app/",
       repo: "https://github.com/KryptonScript/prodigy-internship/tree/main/Web-Dev/task-2-stopwatch-web-application",
+    },
+    {
+      title: "Tic-Tac-Toe",
+      description: 
+      "Tic-Tac-Toe web application game with an option of two players game or play with AI. ",
+      technologies: ["HTML", "CSS", "JS"],
+      href: "https://tictactoexoox.netlify.app/",
+      repo: "https://github.com/KryptonScript/prodigy-internship/tree/main/Web-Dev/task-3-tic-tac-toe-web-application",
     },
     {
       title: "Weather App",
