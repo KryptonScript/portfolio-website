@@ -87,7 +87,7 @@ export const siteConfig = {
         "Some Prisoner Information System (SPIS) securely stores prisoner information through a MySQL database system.",
       technologies: ["HTML", "CSS", "JS", "PHP", "MySQL"],
       href: "https://somepis.netlify.app/",
-      repo: "https://github.com/KryptonScript/spis",
+      repo: "https://github.com/KryptonScript/spis"
     },
     {
       title: "CV Kirubel",
@@ -95,7 +95,7 @@ export const siteConfig = {
         "Made my CV as a webpage and made it accessible on the internet for recruiters. This was my first website deployment experience.",
       technologies: ["HTML", "CSS", "React"],
       href: "https://cv-kirubel-eshetu.vercel.app/", 
-      repo: "https://github.com/KryptonScript/CV-Kirubel-Eshetu",
+      repo: "https://github.com/KryptonScript/CV-Kirubel-Eshetu"
     },
     {
       title: "Mihiret Bonda",
@@ -103,39 +103,22 @@ export const siteConfig = {
       "Website made for Mihiret Bonda retail shop using React.",
       technologies: ["HTML", "CSS", "JS", "React"],
       href: "https://mihiret-bonda.vercel.app/",
-      repo: "https://github.com/KryptonScript/Mihiret-Bonda", 
-    },
-    {
-      title: "Classic Stopwatch",
-      description:
-        "A stopwatch web application made with HTML, CSS and JavaScript. It helps track time in HH:MM:SS:CC format implying Hours:Minutes:Second:Centiseconds. You can also take laps",
-      technologies: ["HTML", "CSS", "JS"],
-      href: "https://classic-stopwatch.netlify.app/",
-      repo: "https://github.com/KryptonScript/prodigy-internship/tree/main/Web-Dev/task-2-stopwatch-web-application",
-    },
-    {
-      title: "Tic-Tac-Toe",
-      description: 
-      "Tic-Tac-Toe web application game with an option of two players game or play with AI. ",
-      technologies: ["HTML", "CSS", "JS"],
-      href: "https://tictactoexoox.netlify.app/",
-      repo: "https://github.com/KryptonScript/prodigy-internship/tree/main/Web-Dev/task-3-tic-tac-toe-web-application",
-    },
-    {
-      title: "Weather App",
-      description:
-        "This weather app informs the weather condition of a city you want or based on your current location.",
-      technologies: ["HTML", "CSS", "JS"],
-      href: "https://weathercheckkr.netlify.app/",
-      repo: "https://github.com/KryptonScript/prodigy-internship/tree/main/Web-Dev/task-5-weather-app",
+      repo: "https://github.com/KryptonScript/Mihiret-Bonda"
     },
     {
       title: "QuoLand",
       description: "Land of Bible Verses and Inspirational Quotes",
       technologies: ["HTML", "CSS", "JS", "JSON"],
       href: "https://quoland.netlify.app/",
-      repo: "https://github.com/KryptonScript/QuoLand",
+      repo: "https://github.com/KryptonScript/QuoLand"
     },
+    {
+      title: "Agape Choir Website",
+      description: "Website for Agape choir youth christian ministry",
+      technologies: ["Next.js", "Tailwindcss"],
+      href: "https://agape-choir.vercel.app/",
+      repo: "Private for the moment"
+    }
   ],
 
   experience: <Experience[]>[
@@ -145,7 +128,7 @@ export const siteConfig = {
       start: "Jun 2026",
       end: "Present",
       summary: "I have started freelancing. I am open to remote, freelance jobs.",
-      highlights: ["Front-End Development", "Back-End Website Development", "SQL server administration", ],
+      highlights: ["Frontend Development", "Backend Website Development", "SQL server administration", ],
     },
     {
       company: "INSA",
