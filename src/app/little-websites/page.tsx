@@ -1,9 +1,9 @@
 import { FiGithub } from "react-icons/fi";
 import { FaExternalLinkAlt } from "react-icons/fa";
-
+import { TiltCard } from "@/components/TiltCard";
 
 export const metadata = {
-  title: "Little Websites Made",
+  title: "Little Projs",
 };
 
 const littleProjects = [
@@ -51,25 +51,32 @@ export default function Test() {
   return (
     <>
       <h1 className="text-center text-3xl mt-5 underline">
-        Little websites made so far
+        Little projects made so far
       </h1>
-      <div className="cardContainer grid grid-cols-2 gap-4 m-10">
+      <div className="cardContainer grid md:grid-cols-2 gap-6 m-10 ">
         {littleProjects.map((item) => (
-          <div key={item.title} className="web">
+          <TiltCard
+            key={item.title}
+            className="web relative overflow-hidden rounded-xl border border-black/10 dark:border-white/20 transition-transform hover:-translate-y-1 hover:shadow-md card-surface h-64 md:h-72"
+          >
             <iframe
               src={item.href}
-              className="h-64 w-full rounded-lg md:h-72" />
-              <div className="absolute inset-x-0 bottom-0 translte-y-full group-hover:translate-y-0 transition-transform duration-300">
+              title={`${item.title} preview`}
+              className="absolute inset-0 border-0 h-64 w-full rounded-lg md:h-72"
+              loading="lazy"
+              sandbox="allow-forms allow-scripts allow-same-origin allow-popups"
+            />
+            <div className="absolute bg-black inset-x-0 bottom-0 translte-y-full group-hover:translate-y-0 transition-transform duration-300">
               <div className="glass border-t border-black/10 dark:border-white/10 bg-background/80 backdrop-blur px-4 py-3">
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
                     <h3
-                      className="text-base font-semibold truncate"
+                      className="text-base text-foreground font-semibold truncate "
                       title={item.title}
                     >
                       {item.title}
                     </h3>
-                    <p className="mt-0 5 text-xs text-foreground/80 line-clamp-2">
+                    <p className="mt-0 5 text-xs  text-foreground line-clamp-2">
                       {item.description}
                     </p>
                   </div>
@@ -102,7 +109,7 @@ export default function Test() {
                 </div>
               </div>
             </div>
-          </div>
+          </TiltCard>
         ))}
       </div>
     </>

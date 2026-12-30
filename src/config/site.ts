@@ -35,11 +35,12 @@ export const siteConfig = {
   email: "kirubelwinner@gmail.com",
   avatar: "/Cool Programmer.png",
   description:
-    "👨🏾‍💻 Aspiring developer, currently working as a Freelancer. \n 🖥️ Trying to learn, build, grow and sell by solving problems in daily life routine through coding.",
+    "👨🏾‍💻 Software developer, currently working as a Freelancer. \n 🖥️ Trying to learn, build, grow and sell by solving problems in daily life routine through coding.",
   keywords: [
     "Software Developer",
     "Computer Programmer",
     "Website Developer",
+    "Application Developer",
     "Frontend",
     "Backend",
     "Node.js",
@@ -128,7 +129,7 @@ export const siteConfig = {
       start: "Jun 2026",
       end: "Present",
       summary: "I have started freelancing. I am open to remote, freelance jobs.",
-      highlights: ["Frontend Development", "Backend Website Development", "SQL server administration", ],
+      highlights: ["Full-Stack Web Development", "Backend Website Development", "SQL server administration", ],
     },
     {
       company: "INSA",

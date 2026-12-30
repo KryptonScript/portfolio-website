@@ -49,11 +49,6 @@ export function Hero() {
           className="group inline-flex items-center rounded-md bg-accent text-background px-4 py-2 text-sm font-medium hover-opacity-90 shadow">
           View Projects
         </a>
-        <a
-          href="#experience"
-          className="group inline-flex items-center rounded-md border border-black/10 dark:border-white px-4 py-2 text-sm font-medium hover:bg-accent/5 dark:hover:bg-white/10">
-          My Experience
-        </a>
       </div>
       <motion.div
         initial={{ opacity: 0 }}
