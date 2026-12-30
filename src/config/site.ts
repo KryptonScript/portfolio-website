@@ -40,7 +40,7 @@ export const siteConfig = {
     "Software Developer",
     "Computer Programmer",
     "Website Developer",
-    "Application Developer",
+    "Mobile Application Developer",
     "Frontend",
     "Backend",
     "Node.js",
@@ -80,7 +80,7 @@ export const siteConfig = {
       description: "Here you may find little websites I have made.",
       technologies: ["HTML", "CSS", "JS"],
       href: "/little-websites",
-      repo: "https://github.com/KryptonScript"
+      repo: "https://github.com/KryptonScript/practice-codes"
     },
     {
       title: "SPIS",
@@ -118,7 +118,6 @@ export const siteConfig = {
       description: "Website for Agape choir youth christian ministry",
       technologies: ["Next.js", "Tailwindcss"],
       href: "https://agape-choir.vercel.app/",
-      repo: "Private for the moment"
     }
   ],
 
@@ -129,7 +128,7 @@ export const siteConfig = {
       start: "Jun 2026",
       end: "Present",
       summary: "I have started freelancing. I am open to remote, freelance jobs.",
-      highlights: ["Full-Stack Web Development", "Backend Website Development", "SQL server administration", ],
+      highlights: ["Full-Stack Web Development", "Mobile app development", "SQL server administration", ],
     },
     {
       company: "INSA",
